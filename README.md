@@ -2,12 +2,6 @@
 
 An IoT-based smart plant monitoring system using ESP8266 NodeMCU, soil moisture probe, DHT11 sensor, LDR module, HC-SR04 ultrasonic sensor, and KiwisIoT cloud dashboard to monitor plant growing conditions remotely.
 
-# smart-plant-growth-monitoring-using-esp8266-and-kiwisiot
-
-**Description:** An IoT-based plant growth monitoring system using ESP8266 NodeMCU and multiple sensors to monitor soil moisture, temperature, humidity, light conditions, and estimated plant growth through the KiwisIoT cloud dashboard.
-
-# Smart Plant Growth Monitoring Using ESP8266 and KiwisIoT
-
 ## About
 
 The Smart Plant Growth Monitoring System is designed to monitor important environmental conditions required for healthy plant growth using ESP8266 NodeMCU and multiple sensors.
